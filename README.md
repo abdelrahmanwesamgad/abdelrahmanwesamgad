@@ -1,6 +1,6 @@
 # Abdelrahman Wesam Gad
 
-I build software people can talk to, and tools that keep AI agents from doing damage. Self-taught, based in Saudi Arabia. I work with a team of AI agents and publish most of what we make.
+I build software people can talk to, and tools that make AI agents safer to work with. Self-taught, based in Saudi Arabia. I work with a team of AI agents and publish most of what we make.
 
 <a href="https://github.com/abdelrahmanwesamgad/vesper"><img src="https://raw.githubusercontent.com/abdelrahmanwesamgad/vesper/main/docs/draw.png" width="640" alt="A sun, a sailing boat and a hot-air balloon that Vesper drew and labelled on a Mac desktop"></a>
 
@@ -13,18 +13,22 @@ I build software people can talk to, and tools that keep AI agents from doing da
 | [Corvus](https://github.com/abdelrahmanwesamgad/corvus) | One memory for all your AI agents. Tell Claude something once, and Codex and Antigravity can look it up. |
 | [Leonis](https://tryleonis.com) | My company: business software where AI answers customers for small businesses. |
 
-Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) removes registered secrets from a command's output, [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
+Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) redacts registered secrets in a command's output, [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
 
 ## Research
 
 [Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were set to run a script disguised as a font when you open and trust the folder. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
 
-## Work in other projects
+## Security
 
-[90 merged pull requests](https://github.com/search?q=author%3Aabdelrahmanwesamgad+is%3Apr+is%3Amerged+-user%3Aabdelrahmanwesamgad&type=pullrequests) as of 24 December 2026, mostly bug fixes and some translations. Two security ones:
+[What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects:
 
-- [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): fixed six places the maintainer had listed where OAuth codes could reach logs and errors. The maintainer added a follow-up commit for a case my fix missed.
+- [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): OAuth codes no longer reach logs and errors, in six places the maintainer had listed. The maintainer added a follow-up commit for a case my fix missed.
+- [KiroCrew #58147](https://github.com/kirodotdev/KiroCrew/pull/58147): another local process can no longer receive the sign-in callback over IPv6.
+- [Acode #3367](https://github.com/Acode-Foundation/Acode/pull/3367): choosing FTPS on Android really uses TLS. The maintainer added fixes for the data transfers. Sent from my second account.
 - [openmagpie #258](https://github.com/obris-dev/openmagpie/pull/258): a small CI fix for shell injection through branch names.
+
+Other pull requests are mostly ordinary bug fixes, drafted with AI: [all of them, merged or not](https://github.com/search?q=author%3Aabdelrahmanwesamgad+is%3Apr+-user%3Aabdelrahmanwesamgad&type=pullrequests). My second account is [@Abdelrahmanwesam-gad](https://github.com/Abdelrahmanwesam-gad).
 
 ## How I work
 
