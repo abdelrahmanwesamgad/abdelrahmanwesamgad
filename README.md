@@ -13,17 +13,19 @@ I build software people can talk to, and tools that make AI agents safer to work
 | [Corvus](https://github.com/abdelrahmanwesamgad/corvus) | One memory for all your AI agents. Tell Claude something once, and Codex and Antigravity can look it up. |
 | [Leonis](https://tryleonis.com) | My company: business software where AI answers customers for small businesses. |
 
-Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) redacts registered secrets in a command's output, [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
+Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) keeps stored secrets out of command output, [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
 
 ## Research
 
-[Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were set to run a script disguised as a font when you open and trust the folder. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
+[Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were configured to run a script disguised as a font when you open and trust the folder. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
 
 ## Security
 
+[My checkers compared with three known ones](https://github.com/abdelrahmanwesamgad/repo-check-comparison), on public test cases, with the cases where mine lose. [Threat model](https://github.com/abdelrahmanwesamgad/agentaudit/blob/main/THREAT-MODEL.md) for opening a stranger's project with an AI agent.
+
 [What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects (the first three were already public issues, reported by others):
 
-- [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): OAuth codes no longer reach logs and errors, in six places the maintainer had listed. The maintainer added a follow-up commit for a case my fix missed.
+- [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): OAuth login codes no longer reach logs and error messages, in four places from a list the maintainer had published. The maintainer added a follow-up commit for a case my fix missed.
 - [KiroCrew #58147](https://github.com/kirodotdev/KiroCrew/pull/58147): another local process can no longer receive the sign-in callback over IPv6.
 - [Acode #3367](https://github.com/Acode-Foundation/Acode/pull/3367): choosing FTPS on Android really uses TLS. The maintainer added fixes for the data transfers. Sent from my second account.
 - [openmagpie #258](https://github.com/obris-dev/openmagpie/pull/258): a small CI fix for shell injection through branch names.
