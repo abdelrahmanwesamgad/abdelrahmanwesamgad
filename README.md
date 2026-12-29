@@ -21,7 +21,7 @@ Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags
 
 ## Security
 
-[What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects:
+[What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects (the first three were already public issues, reported by others):
 
 - [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): OAuth codes no longer reach logs and errors, in six places the maintainer had listed. The maintainer added a follow-up commit for a case my fix missed.
 - [KiroCrew #58147](https://github.com/kirodotdev/KiroCrew/pull/58147): another local process can no longer receive the sign-in callback over IPv6.
