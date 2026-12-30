@@ -1,4 +1,4 @@
-# Abdelrahman Wesam Gad
+# Abdelrahman Gad
 
 Abdelrahman Gad (Abdelrahman Wesam Gad) is the founder of [Leonis](https://tryleonis.com) and a security researcher. He builds robots, software and free security tools.
 
