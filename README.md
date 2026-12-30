@@ -13,11 +13,11 @@ I build software people can talk to, and tools that make AI agents safer to work
 | [Corvus](https://github.com/abdelrahmanwesamgad/corvus) | One memory for all your AI agents. Tell Claude something once, and Codex and Antigravity can look it up. |
 | [Leonis](https://tryleonis.com) | My company: business software where AI answers customers for small businesses. |
 
-Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) keeps stored secrets out of command output, [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
+Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags risky npm install scripts, [scrubrun](https://github.com/abdelrahmanwesamgad/scrubrun) removes stored secrets from command output (with [known limits](https://github.com/abdelrahmanwesamgad/scrubrun)), [agent-undo](https://github.com/abdelrahmanwesamgad/agent-undo) restores a project after an AI agent, and [nightshift](https://github.com/abdelrahmanwesamgad/nightshift) runs Claude Code overnight.
 
 ## Research
 
-[Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were configured to run a script disguised as a font when you open and trust the folder. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
+[Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were configured to run a script disguised as a font when you open and trust the folder and allow automatic tasks. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
 
 ## Security
 
