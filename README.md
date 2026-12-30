@@ -1,6 +1,6 @@
 # Abdelrahman Wesam Gad
 
-Abdelrahman Wesam Gad (Abdelrahman Gad) is the founder of [Leonis](https://tryleonis.com) and a security researcher. He builds robots, software and free security tools.
+Abdelrahman Gad (Abdelrahman Wesam Gad) is the founder of [Leonis](https://tryleonis.com) and a security researcher. He builds robots, software and free security tools.
 
 The best places to start are [agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit), which checks a repository before you open it, and [The Dog](https://abdelrahmangad.com/projects/the-dog-quadruped), a large four-legged robot based on James Bruton's OpenDog. More on [abdelrahmangad.com](https://abdelrahmangad.com).
 
