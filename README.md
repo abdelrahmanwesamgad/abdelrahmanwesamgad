@@ -1,6 +1,10 @@
 # Abdelrahman Wesam Gad
 
-I build software people can talk to, and tools that make AI agents safer to work with. Self-taught, based in Saudi Arabia. I work with a team of AI agents and publish most of what we make.
+Abdelrahman Wesam Gad (Abdelrahman Gad) is the founder of [Leonis](https://tryleonis.com) and a security researcher. He builds robots, software and free security tools.
+
+The best places to start are [agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit), which checks a repository before you open it, and [The Dog](https://abdelrahmangad.com/projects/the-dog-quadruped), a large four-legged robot based on James Bruton's OpenDog. More on [abdelrahmangad.com](https://abdelrahmangad.com).
+
+I work with a team of AI agents and publish most of what we make.
 
 <a href="https://github.com/abdelrahmanwesamgad/vesper"><img src="https://raw.githubusercontent.com/abdelrahmanwesamgad/vesper/main/docs/draw.png" width="640" alt="A sun, a sailing boat and a hot-air balloon that Vesper drew and labelled on a Mac desktop"></a>
 
@@ -8,8 +12,8 @@ I build software people can talk to, and tools that make AI agents safer to work
 
 | Project | What it does |
 |---|---|
-| [Vesper](https://github.com/abdelrahmanwesamgad/vesper) | Talk to your computer and watch it work. It clicks, types, writes and draws on your screen. Mac, Windows and Linux, in twelve languages. The picture above is its work. |
 | [agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) | Checks a repository before you open it: auto-run tasks, disguised scripts, risky hooks and exposed keys. Runs nothing. |
+| [Vesper](https://github.com/abdelrahmanwesamgad/vesper) | Talk to your computer and watch it work. It clicks, types, writes and draws on your screen. Mac, Windows and Linux, in twelve languages. The picture above is its work. |
 | [Corvus](https://github.com/abdelrahmanwesamgad/corvus) | One memory for all your AI agents. Tell Claude something once, and Codex and Antigravity can look it up. |
 | [Leonis](https://tryleonis.com) | My company: business software where AI answers customers for small businesses. |
 
@@ -17,7 +21,7 @@ Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags
 
 ## Research
 
-[Fonts that are not fonts](https://github.com/abdelrahmanwesamgad/fake-font-tasks): 51 of 287 sampled public repositories were configured to run a script disguised as a font when you open and trust the folder and allow automatic tasks. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
+[51 projects set up to run a hidden script when you open the folder](https://abdelrahmangad.com/blog/fonts-that-are-not-fonts/) ([data and rules](https://github.com/abdelrahmanwesamgad/fake-font-tasks)): 51 of 287 sampled public repositories were configured to run a script disguised as a font when you open and trust the folder and allow automatic tasks. The trick was already known; this adds a December 2026 snapshot and 23 file hashes.
 
 ## Security
 
