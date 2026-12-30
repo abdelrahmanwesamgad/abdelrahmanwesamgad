@@ -27,7 +27,7 @@ Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags
 
 [My checkers compared with three known ones](https://github.com/abdelrahmanwesamgad/repo-check-comparison), on public test cases, with the cases where mine lose. [Threat model](https://github.com/abdelrahmanwesamgad/agentaudit/blob/main/THREAT-MODEL.md) for opening a stranger's project with an AI agent.
 
-[What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects (the first three were already public issues, reported by others):
+I have done security research since 2024, and made it my main focus in 2026. [What I do, what I found and how I report](https://abdelrahmangad.com/security). Fixes merged in other projects (the first three were already public issues, reported by others):
 
 - [mcpproxy-go #2412](https://github.com/smart-mcp-proxy/mcpproxy-go/pull/2412): OAuth login codes no longer reach logs and error messages, in four places from a list the maintainer had published. The maintainer added a follow-up commit for a case my fix missed.
 - [KiroCrew #58147](https://github.com/kirodotdev/KiroCrew/pull/58147): another local process can no longer receive the sign-in callback over IPv6.
