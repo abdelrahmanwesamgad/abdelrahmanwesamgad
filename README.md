@@ -34,7 +34,7 @@ Smaller tools: [postscan](https://github.com/abdelrahmanwesamgad/postscan) flags
 - [Acode #3367](https://github.com/Acode-Foundation/Acode/pull/3367): choosing FTPS on Android really uses TLS. The maintainer added fixes for the data transfers. Sent from my second account.
 - [openmagpie #258](https://github.com/obris-dev/openmagpie/pull/258): a small CI fix for shell injection through branch names.
 
-Other pull requests are mostly ordinary bug fixes, drafted with AI: [all of them, merged or not](https://github.com/search?q=author%3Aabdelrahmanwesamgad+is%3Apr+-user%3Aabdelrahmanwesamgad&type=pullrequests). My second account is [@Abdelrahmanwesam-gad](https://github.com/Abdelrahmanwesam-gad).
+Other pull requests are mostly ordinary bug fixes, drafted with AI: [all of them, merged or not](https://github.com/search?q=author%3Aabdelrahmanwesamgad+is%3Apr+-user%3Aabdelrahmanwesamgad&type=pullrequests). The number of merged ones, counted every hour, is on [my site](https://abdelrahmangad.com). My second account is [@Abdelrahmanwesam-gad](https://github.com/Abdelrahmanwesam-gad).
 
 ## How I work
 
