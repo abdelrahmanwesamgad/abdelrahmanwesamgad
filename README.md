@@ -34,4 +34,4 @@ Other pull requests are mostly ordinary bug fixes, drafted with AI: [all of them
 
 ## How I work
 
-AI agents, mainly Claude Code, do most of the coding, searching and code reading. I set the goals and answer for what is published under my name. Found a security problem in one of my tools? Use "Report a vulnerability" on that project's Security tab.
+AI agents, mainly Claude Code, do most of the coding, searching, code reading and drafting of texts. I set the goals and answer for what is published under my name. Found a security problem in one of my tools? Use "Report a vulnerability" on that project's Security tab.
